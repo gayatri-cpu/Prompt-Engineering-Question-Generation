@@ -1,0 +1,21 @@
+COMPARISON REPORT
+
+Strategy 1 - Basic Prompt
+Quality : Good
+Relevance : Good
+Clarity : Medium
+
+Strategy 2 - Structured Prompt
+Quality : Very Good
+Relevance : Very Good
+Clarity : Very Good
+
+Strategy 3 - Role Based Prompt
+Quality : Good
+Relevance : Very Good
+Clarity : Good
+
+Conclusion:
+
+Structured Prompt generated the best assessment questions.
+The questions were clear, relevant and had fewer duplicates.

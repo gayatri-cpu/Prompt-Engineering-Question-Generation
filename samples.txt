@@ -1,0 +1,32 @@
+DOMAIN: Python
+DIFFICULTY: Easy
+
+================================
+
+PROMPT STRATEGY 1
+
+1. What is a Python list?
+2. What is a variable in Python?
+3. What is a tuple?
+4. What is a dictionary?
+5. What is the print() function?
+
+================================
+
+PROMPT STRATEGY 2
+
+1. What is the purpose of the len() function?
+2. How do you create a list in Python?
+3. What is a dictionary used for?
+4. Explain a variable in Python.
+5. What is a tuple?
+
+================================
+
+PROMPT STRATEGY 3
+
+1. Differentiate between a list and tuple.
+2. Why are variables important in Python?
+3. Explain the role of loops in Python.
+4. What is the purpose of functions?
+5. How are dictionaries useful?
